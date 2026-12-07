@@ -1,0 +1,13 @@
+[
+  {
+    "id": "q1",
+    "question": "What is the purpose of this RAG service?",
+    "reference_answer": "To answer questions over user-uploaded documents with citations.",
+    "should_refuse": false
+  },
+  {
+    "id": "q-unanswerable-1",
+    "question": "What is the exact population of Mars in 2026 according to the documents?",
+    "should_refuse": true
+  }
+]
